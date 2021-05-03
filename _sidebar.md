@@ -1,6 +1,6 @@
 ## 회의록
 
-- [sample](aaa)
+- [0503](https://github.com/codesqurd-master-DD/baseball/wiki/0503)
 
 ## 활동 기록
 
