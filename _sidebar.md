@@ -6,5 +6,9 @@
 
 - [sample](aaa)
 
+## 협업 룰
+
+- [협업 룰](https://github.com/codesqurd-master-DD/baseball/wiki/%ED%98%91%EC%97%85-%EB%A3%B0)
+
 
 
