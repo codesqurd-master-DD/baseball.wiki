@@ -3,7 +3,6 @@
 [Component tree](https://drive.google.com/file/d/1QG6rWcexjK_7iicHpZeU2mmkGw0DT3eI/view?usp=sharing)
 
 ![baseball (1)](https://user-images.githubusercontent.com/41738385/116982471-cc5baf80-ad03-11eb-878e-47394c893f82.png)
-![스크린샷 2021-05-04 오후 6 08 50](https://user-images.githubusercontent.com/71510362/116982591-ee553200-ad03-11eb-87b0-17f70105eebd.png)
 
 # Feature list
 ​
