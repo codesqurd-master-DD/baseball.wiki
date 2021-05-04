@@ -1,5 +1,5 @@
 [Component tree](https://drive.google.com/file/d/1QG6rWcexjK_7iicHpZeU2mmkGw0DT3eI/view?usp=sharing)
-![baseball](https://user-images.githubusercontent.com/41738385/116981859-0d06f900-ad03-11eb-8197-3334997a95dc.png)
+![baseball](https://user-images.githubusercontent.com/41738385/116982413-bb12a300-ad03-11eb-9144-61bfa9784200.png)
 
 # 야구게임
 ​
