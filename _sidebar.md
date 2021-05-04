@@ -14,4 +14,7 @@
 - [페어 프로그래밍](https://github.com/codesqurd-master-DD/baseball/wiki/%ED%8E%98%EC%96%B4-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
 - [기타](https://github.com/codesqurd-master-DD/baseball/wiki/%EA%B8%B0%ED%83%80)
 
+## 설계
+
+- [Component tree \/ feature list](https://github.com/codesqurd-master-DD/baseball/wiki/Component-tree-%5C--feature-list)
 
