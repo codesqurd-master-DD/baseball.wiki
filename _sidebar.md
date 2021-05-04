@@ -17,5 +17,5 @@
 
 ## 설계
 
-- [Component tree \/ feature list](https://github.com/codesqurd-master-DD/baseball/wiki/Component-tree-%5C--feature-list)
+- [Component tree \/ feature list](https://github.com/codesqurd-master-DD/baseball/wiki/Component-tree,-feature-list)
 
