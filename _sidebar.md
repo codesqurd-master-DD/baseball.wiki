@@ -5,7 +5,7 @@
 
 ## 활동 기록
 
-- [sample](aaa)
+- [활동기록](https://github.com/codesqurd-master-DD/baseball/wiki/%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D)
 
 ## 협업 룰
 
