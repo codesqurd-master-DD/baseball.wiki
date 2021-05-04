@@ -1,7 +1,7 @@
 ## 회의록
 
 - [0503](https://github.com/codesqurd-master-DD/baseball/wiki/0503)
-- [0503](https://github.com/codesqurd-master-DD/baseball/wiki/0504)
+- [0504](https://github.com/codesqurd-master-DD/baseball/wiki/0504)
 
 ## 활동 기록
 
