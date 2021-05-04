@@ -1,8 +1,11 @@
+# Component truee
+
 [Component tree](https://drive.google.com/file/d/1QG6rWcexjK_7iicHpZeU2mmkGw0DT3eI/view?usp=sharing)
+
 ![baseball (1)](https://user-images.githubusercontent.com/41738385/116982471-cc5baf80-ad03-11eb-878e-47394c893f82.png)
 
 
-# 야구게임
+# Feature list
 ​
 ## 시작페이지
 ​
