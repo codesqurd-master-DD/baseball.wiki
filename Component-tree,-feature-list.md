@@ -6,12 +6,54 @@
 ​
 ### 메뉴박스
 ​
-- [ ] 페이지 로드시, 서버에 게임정보 요청하기(대진표를 받을지, 팀만 받아서 클라이언트에서 대진을 짤지)
+- [ ] 페이지 로드시, 서버에 게임정보(대진표) 요청하기
 ​
-  ```react
-  // 팀명: 원정인지 홈인지
-  // 선택된 팀명인지 아닌지
-  ```
+```
+request : GET, {}
+response : {
+  games: [
+    {
+      gameId: 1,
+      home: {
+        teamId: "team-1",
+        teamName: "Captin",
+        selected: false,
+      },
+      away: {
+        teamId: "team-2",
+        teamName: "Mavel",
+        selected: true,
+      },
+    },
+    {
+      gameId: 2,
+      home: {
+        teamId: "team-3",
+        teamName: "Twins",
+        selected: false,
+      },
+      away: {
+        teamId: "team-4",
+        teamName: "Tigers",
+        selected: true,
+      },
+    },
+    {
+      gameId: 3,
+      home: {
+        teamId: "team-5",
+        teamName: "Rockets",
+        selected: false,
+      },
+      away: {
+        teamId: "team-6",
+        teamName: "Dodgers",
+        selected: true,
+      },
+    },
+  ];
+}
+```
 ​
 - [ ] 스크롤 UI로 렌더링 되게 함(마우스가 해당 영역 안에 있을때만 스크롤 동작)
 ​
@@ -22,11 +64,55 @@
 ​
 - [ ] 팀을 선택했을때(클릭 시), hover 되면 팀명이 빨간색으로 변경
 ​
-  ```react
-  // 선택된 팀명인지 아닌지
-  // 선택된 팀이면 flag
-  // 선택된 팀이 아니면, 두 팀에 대한 정보(해당 팀에 대한 선수정보) 
-  ```
+```react
+request : GET , {}
+response : 
+
+// 이미 선택된 팀이면
+{
+  isSelected: true,
+};
+
+// 선택되지 않은 팀이면
+{
+  isSelected: false,
+  homeTeamData: {
+    teamName: "Rockets",
+    players: [
+      {
+        playerName: "류현진",
+      },
+      {
+        playerName: "DD",
+      },
+      {
+        playerName: "Woody",
+      },
+      {
+        playerName: "Luke",
+      },
+    ],
+  },
+  awayTeamData: {
+    teamName: "Captain",
+    players: [
+      {
+        playerName: "Autumn",
+      },
+      {
+        playerName: "Seong",
+      },
+      {
+        playerName: "Q",
+      },
+      {
+        playerName: "Json",
+      },
+    ],
+  },
+};
+
+```
 ​
 - [ ] 이미 선택된 팀이면, 해당 안내 메세지 출력 ex) 이미 선택된 팀입니다!
 ​
@@ -51,8 +137,17 @@
 - [ ] 마우스가 해당 영역 안에 있을때만 스크롤 동작
 ​
 ```react
-// 통신 지점: 경기 종료 기준? 피치 기준? 선수한명 기준..? 저장
-// 정확한 로그기록 : 피치기준 > 선수한명 기준 > 경기 종료기준 
+// 통신 지점 : 한 선수의 SBO 결과가 나올 때마다
+request : POST, {
+  gameId: "game-1",
+  score: [1, 2],
+  inning: [2, "top"],
+  teamID: "team-1",
+  playerID: "player-1",
+  playerLog: ["ball", "strike", "ball"],
+};
+response :
+{}
 ```
 ​
 ### 상세점수 팝업
