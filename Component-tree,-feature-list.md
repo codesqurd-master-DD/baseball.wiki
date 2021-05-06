@@ -148,7 +148,7 @@ response :
 ```react
 // 점수에 변동이 생기면 post 요청
 request : POST, {
-gameId: 'team-1'
+gameId, teamId, inningNumber, score
 }
 response : {}
 ```
@@ -165,7 +165,8 @@ response : {}
 request : POST, {
   gameId: "game-1",
   score: [1, 2],
-  inning: [2, "top"],
+  inningNumber: int,
+  inningHalf: int,
   teamID: "team-1",
   playerID: "player-1",
   playerLog: ["ball", "strike", "ball"],
