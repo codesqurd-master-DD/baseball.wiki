@@ -77,6 +77,7 @@ response :
  {
   isSelected: false,
   homeTeamData: {
+    teamId: INT
     teamName: "Rockets",
     pitcher: {
       playerId: "player-0",
