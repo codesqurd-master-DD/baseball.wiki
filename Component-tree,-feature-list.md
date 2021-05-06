@@ -145,6 +145,7 @@ request : POST, {
   teamID: "team-1",
   playerID: "player-1",
   playerLog: ["ball", "strike", "ball"],
+  currentState : [0,1,1]
 };
 response :
 {}
