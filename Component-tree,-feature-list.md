@@ -74,38 +74,54 @@ response :
 };
 
 // 선택되지 않은 팀이면
-{
+ {
   isSelected: false,
   homeTeamData: {
     teamName: "Rockets",
-    players: [
+    pitcher: {
+      playerId: "player-0",
+      playerNumber: "number-0",
+      playerName: "류현진",
+    },
+    batters: [
       {
-        playerName: "류현진",
-      },
-      {
+        playerId: "player-1",
+        playerNumber: "number-1",
         playerName: "DD",
       },
       {
+        playerId: "player-2",
+        playerNumber: "number-2",
         playerName: "Woody",
       },
       {
+        playerId: "player-2",
+        playerNumber: "number-2",
         playerName: "Luke",
       },
     ],
   },
   awayTeamData: {
     teamName: "Captain",
-    players: [
+    pitcher: {
+      playerId: "player-0",
+      playerNumber: "number-0",
+      playerName: "박찬호",
+    },
+    batters: [
       {
-        playerName: "Autumn",
-      },
-      {
-        playerName: "Seong",
-      },
-      {
+        playerId: "player-1",
+        playerNumber: "number-1",
         playerName: "Q",
       },
       {
+        playerId: "player-2",
+        playerNumber: "number-2",
+        playerName: "Seong",
+      },
+      {
+        playerId: "player-3",
+        playerNumber: "number-4",
         playerName: "Json",
       },
     ],
