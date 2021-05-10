@@ -24,39 +24,36 @@
 - url : `/game` (http://54.180.73.20:8080/game)
 ```json
 {
- "response":
-  [
-    {
-      "gameId":1,
-      "home":
-         {
+   "response":[
+      {
+         "gameId":1,
+         "home":{
             "teamId":13,
             "teamName":"Los Angeles Angels",
             "selected":false
          },
-      "away":
-         {
+         "away":{
             "teamId":20,
             "teamName":"Oakland Athletics",
-            "selected":false}
-         },
-    {
-      "gameId":2,
-      "home":
-         {
+            "selected":false
+         }
+      },
+      {
+         "gameId":2,
+         "home":{
             "teamId":16,
             "teamName":"Milwaukee Brewers",
             "selected":false
          },
-      "away":
-         {
+         "away":{
             "teamId":22,
-            "teamName":"Pittsburgh",
-            "selected":false}
-         },
-    ...
-  ],
- "message" : "success"
+            "teamName":"Pittsburgh Pirates",
+            "selected":false
+         }
+      },
+      ...
+   ],
+   "message":"success"
 }
 ```
 ### 1-2. 대진표 목록 일부 출력
@@ -68,55 +65,62 @@
   - /game/2 요청 시, game id 5~8까지
 ```json
 {
- "response":
-  [
-    {
-      "gameId":1,
-      "home":
-         {
+   "response":[
+      {
+         "gameId":1,
+         "home":{
             "teamId":13,
             "teamName":"Los Angeles Angels",
             "selected":false
          },
-      "away":
-         {
+         "away":{
             "teamId":20,
             "teamName":"Oakland Athletics",
-            "selected":false}
-         },
-    {
-      "gameId":2,
-      "home":
-         {
+            "selected":false
+         }
+      },
+      {
+         "gameId":2,
+         "home":{
             "teamId":16,
             "teamName":"Milwaukee Brewers",
             "selected":false
          },
-      "away":
-         {
+         "away":{
             "teamId":22,
-            "teamName":"Pittsburgh",
-            "selected":false}
-         },
-    {
-      "gameId":3,
-      "home":
-         {
+            "teamName":"Pittsburgh Pirates",
+            "selected":false
+         }
+      },
+      {
+         "gameId":3,
+         "home":{
             "teamId":28,
             "teamName":"Texas Rangers",
             "selected":false
          },
-      "away":
-         {
+         "away":{
             "teamId":8,
             "teamName":"Cleveland Indians",
-            "selected":false}
+            "selected":false
          }
-    }
-  ],
- "message" : "success"
+      },
+      {
+         "gameId":4,
+         "home":{
+            "teamId":4,
+            "teamName":"Boston Red Sox",
+            "selected":false
+         },
+         "away":{
+            "teamId":6,
+            "teamName":"Chicago Cubs",
+            "selected":false
+         }
+      }
+   ],
+   "message":"success"
 }
-
 ```
 ### 1-3. 선택된 팀인지 여부 출력
 - url : `/team/{teamId}/selected` (http://54.180.73.20:8080/team/{teamId}/selected)
@@ -138,5 +142,7 @@
 }
 ```
 
-
+### 🙏 Thanks to
+- json formatter
+  - https://jsonformatter.curiousconcept.com/
 
