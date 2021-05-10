@@ -142,7 +142,7 @@
 }
 ```
 
-### 🙏 Thanks to
+### 🙏 Thanks To
 - json formatter
   - https://jsonformatter.curiousconcept.com/
 
