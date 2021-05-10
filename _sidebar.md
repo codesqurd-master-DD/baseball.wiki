@@ -7,6 +7,7 @@
 - [0503](https://github.com/codesqurd-master-DD/baseball/wiki/0503)
 - [0504](https://github.com/codesqurd-master-DD/baseball/wiki/0504)
 - [0506](https://github.com/codesqurd-master-DD/baseball/wiki/0506)
+- [0510](https://github.com/codesqurd-master-DD/baseball/wiki/0510)
 
 ## 활동 기록
 
