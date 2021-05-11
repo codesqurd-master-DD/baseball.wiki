@@ -125,20 +125,124 @@
 ### 1-3. 선택된 팀인지 여부 출력
 - url : `/team/{teamId}/selected` (http://54.180.73.20:8080/team/{teamId}/selected)
 - 현재는 선택 되었는지 안되었는지에 대한 정보만 출력 (isSelected 만 출력)
-
-- (1) 이미 선택된 팀일 경우
+#### (1) Request
+```json
+{
+    "teamId" : 1,
+    "gameId" : 10
+}
+```
+#### (1) Response - 이미 선택된 팀일 경우
   - 아직 로그인 기능 구현이 안되어 있으므로 DB 상에는 모두 false 상태
   - 테스트를 위해서 `teamId = 1`인 팀의 경우 true로 리턴하도록 구현(하드코딩..;;)
 ```json
 {
-   "isSelected":true
+    "response": {
+        "isSelected": true
+    },
+    "message": "success"
 }
 ```
-- (2) 선택되지 않은 팀일 경우
+#### (2) Response  선택되지 않은 팀일 경우
   - ⭐️ 아직 선택되지 않은 팀의 경우 바로 각 팀에 대한 정보를 넘겨주는 기능 구현 시 문서 업데이트 할 예정
 ```json
 {
-   "isSelected":false
+    "response": {
+        "isSelected": false,
+        "homeTeamData": {
+            "teamId": 3,
+            "teamName": "Baltimore Orioles",
+            "pitcher": {
+                "playerName": "Baltimore Orioles player 1",
+                "playerNumber": 1,
+                "playerId": 17
+            },
+            "batters": [
+                {
+                    "playerName": "Baltimore Orioles player 4",
+                    "playerNumber": 4,
+                    "playerId": 20
+                },
+                {
+                    "playerName": "Baltimore Orioles player 3",
+                    "playerNumber": 3,
+                    "playerId": 19
+                },
+                {
+                    "playerName": "Baltimore Orioles player 7",
+                    "playerNumber": 7,
+                    "playerId": 23
+                },
+                {
+                    "playerName": "Baltimore Orioles player 6",
+                    "playerNumber": 6,
+                    "playerId": 22
+                },
+                {
+                    "playerName": "Baltimore Orioles player 2",
+                    "playerNumber": 2,
+                    "playerId": 18
+                },
+                {
+                    "playerName": "Baltimore Orioles player 5",
+                    "playerNumber": 5,
+                    "playerId": 21
+                },
+                {
+                    "playerName": "Baltimore Orioles player 8",
+                    "playerNumber": 8,
+                    "playerId": 24
+                }
+            ]
+        },
+        "awayTeamData": {
+            "teamId": 7,
+            "teamName": "Cincinnati Reds",
+            "pitcher": {
+                "playerName": "Cincinnati Reds player 1",
+                "playerNumber": 1,
+                "playerId": 49
+            },
+            "batters": [
+                {
+                    "playerName": "Cincinnati Reds player 7",
+                    "playerNumber": 7,
+                    "playerId": 55
+                },
+                {
+                    "playerName": "Cincinnati Reds player 3",
+                    "playerNumber": 3,
+                    "playerId": 51
+                },
+                {
+                    "playerName": "Cincinnati Reds player 4",
+                    "playerNumber": 4,
+                    "playerId": 52
+                },
+                {
+                    "playerName": "Cincinnati Reds player 2",
+                    "playerNumber": 2,
+                    "playerId": 50
+                },
+                {
+                    "playerName": "Cincinnati Reds player 5",
+                    "playerNumber": 5,
+                    "playerId": 53
+                },
+                {
+                    "playerName": "Cincinnati Reds player 8",
+                    "playerNumber": 8,
+                    "playerId": 56
+                },
+                {
+                    "playerName": "Cincinnati Reds player 6",
+                    "playerNumber": 6,
+                    "playerId": 54
+                }
+            ]
+        }
+    },
+    "message": "success"
 }
 ```
 
