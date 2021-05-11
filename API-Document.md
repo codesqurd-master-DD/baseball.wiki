@@ -124,19 +124,17 @@
 ```
 ### 1-3. 선택된 팀인지 여부 출력
 - ~~url : `/team/{teamId}/selected` (http://54.180.73.20:8080/team/{teamId}/selected)~~
-- url : `/game/selected` (http://54.180.73.20:8080/game/selected) 👈👈 url 수정됨! 2021.05.11 16:38
+- ~~url : `/game/selected` (http://54.180.73.20:8080/game/selected/) 👈👈 url 수정됨! 2021.05.11 16:38~~
+- url : `/game/selected?gameId={숫자}&teamId={숫자}` (http://54.180.73.20:8080/game/selected?gameId={숫자}&teamId={숫자}) 👈👈 url 수정됨! 2021.05.11 18:20
 
 - 현재는 선택 되었는지 안되었는지에 대한 정보만 출력 (isSelected 만 출력)
-#### (1) Request 👈👈 request 추가됨! 2021.05.11 16:38
-```json
-{
-    "teamId" : 1,
-    "gameId" : 10
-}
-```
+#### (1) Request
+- 쿼리 스트링으로 gameId와 teamId 정보 서버로 전달 👈👈 요청 정보 형식이 request body ➡️ query string으로 수정됨! 2021.05.11 18:20
+
 #### (1) Response - 이미 선택된 팀일 경우
   - 아직 로그인 기능 구현이 안되어 있으므로 DB 상에는 모두 false 상태
   - 테스트를 위해서 `teamId = 1`인 팀의 경우 true로 리턴하도록 구현(하드코딩..;;)
+  - 예시 url : http://54.180.73.20:8080/game/selected?gameId=10&teamId=1
 ```json
 {
     "response": {
@@ -147,6 +145,7 @@
 ```
 #### (2) Response  선택되지 않은 팀일 경우
   - ⭐️ 아직 선택되지 않은 팀의 경우 바로 각 팀에 대한 정보를 넘겨주는 기능 구현 시 문서 업데이트 할 예정
+  - 예시 url : http://54.180.73.20:8080/game/selected?gameId=11&teamId=3
 ```json
 {
     "response": {
