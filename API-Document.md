@@ -123,9 +123,11 @@
 }
 ```
 ### 1-3. 선택된 팀인지 여부 출력
-- url : `/team/{teamId}/selected` (http://54.180.73.20:8080/team/{teamId}/selected)
+- ~~url : `/team/{teamId}/selected` (http://54.180.73.20:8080/team/{teamId}/selected)~~
+- url : `/game/selected` (http://54.180.73.20:8080/game/selected) 👈👈 url 수정됨! 2021.05.11 16:38
+
 - 현재는 선택 되었는지 안되었는지에 대한 정보만 출력 (isSelected 만 출력)
-#### (1) Request
+#### (1) Request 👈👈 request 추가됨! 2021.05.11 16:38
 ```json
 {
     "teamId" : 1,
