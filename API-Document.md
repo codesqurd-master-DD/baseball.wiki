@@ -7,6 +7,8 @@
   - 1-1 [전체 대진표 목록 출력](#1-1-전체-대진표-목록-출력)
   - 1-2 [대진표 목록 일부 출력](#1-2-대진표-목록-일부-출력)
   - 1-3 [선택된 팀인지 여부 출력](#1-3-선택된-팀인지-여부-출력)
+#### 2. [게임 진행 상황 관련 URL]((#1-게임-관련-url))
+
 
 
 ## 1. 게임 관련 URL
@@ -242,6 +244,84 @@
                 }
             ]
         }
+    },
+    "message": "success"
+}
+```
+
+
+## 2. 게임 진행 상황 관련 URL
+
+### 2-1. 회차(inning)의 초(top) 혹은 말(bottom) 경기가 시작될 때
+- HTTP request type : `POST`
+- url : `/play/start` (http://54.180.73.20:8080/play/start)
+#### (1) Request
+```json
+{
+   "inningNumber" : 1,
+   "isTop" : true
+}
+```
+#### (2) Response
+```json
+{
+    "response": {
+        "inningId": 1
+    },
+    "message": "success"
+}
+```
+
+### 2-2. 선수 교체 될 때
+- HTTP request type : `PUT`
+- url : `/play/result` (http://54.180.73.20:8080/play/result)
+#### (1) Request
+```json
+{
+   "inningId" : 1,
+   "batter" : 1,
+   "result" : "H",
+   "score" : 3,
+   "baseOne" : 1,
+   "baseTwo" : null,
+   "baseThree" : 3
+}
+```
+#### (2) Response 👈👈 🤔 응답을 어떤 식으로 보낼 지 미정, 협의 필요
+- 현재는 통신 테스트를 위해서, 받아온 데이터를 그대로 리턴, 이후 수정될 예정
+```json
+{
+    "response": {
+        "inningId": 1,
+        "result": "H",
+        "score": 3,
+        "baseOne": 1,
+        "baseTwo": null,
+        "baseThree": 3
+    },
+    "message": "success"
+}
+```
+
+### 2-3. pitch 한 번 진행될 때
+- HTTP request type : `POST`
+- url : `/play/pitch` (http://54.180.73.20:8080/play/pitch)
+
+#### (1) Request
+```json
+{
+   "batter" : 1,
+   "inningId" : 1,
+   "result" : "S"
+}
+```
+#### (2) Response
+```json
+{
+    "response": {
+        "batter": 1,
+        "inningId": 1,
+        "result": "S"
     },
     "message": "success"
 }
