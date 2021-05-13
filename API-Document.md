@@ -257,11 +257,13 @@
 ### 2-1. 회차(inning)의 초(top) 혹은 말(bottom) 경기가 시작될 때
 - HTTP request type : `POST`
 - url : `/play/start` (http://54.180.73.20:8080/play/start)
-#### (1) Request
+#### (1) Request 👈👈 기존 request에서 `gameId`와 `pitcher` 속성 추가 2021.05.13
 ```json
 {
    "inningNumber" : 1,
-   "isTop" : true
+   "isTop" : true,
+   "gameId" : 1,
+   "pitcher" : 1
 }
 ```
 #### (2) Response
