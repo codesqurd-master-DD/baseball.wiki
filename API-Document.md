@@ -13,6 +13,9 @@
   - 2-3 [pitch 한 번 진행 될 때](#2-3-pitch-한-번-진행될-때)
 
 
+## 수정 사항
+#### 1. [request 속성 추가](#1-request--기존-request에서-gameid와-pitcher-속성-추가-20210513) - 20210513
+
 ## 1. 게임 관련 URL
 - ⭐️ 해당 URL 요청에 대한 응답 형식은 크게 response와 message로 구성되어 있음
   - `message`는 큰 의미가 없기 때문에 요청 시 삭제 가능
