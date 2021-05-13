@@ -266,7 +266,7 @@
    "inningNumber" : 1,
    "isTop" : true,
    "gameId" : 1,
-   "pitcher" : 1
+   "pitcherId" : 1
 }
 ```
 #### (2) Response
