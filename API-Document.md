@@ -14,7 +14,8 @@
 
 
 ## 수정 사항
-#### 1. [request 속성 추가](#1-request--기존-request에서-gameid와-pitcher-속성-추가-20210513) - 20210513
+#### 1. [start request 속성 추가](#1-request--기존-request에서-gameid와-pitcher-속성-추가-20210513) - 20210513
+#### 2. [result request 속성 추가](#1-request--기존-request에서-gameid-속성-추가-20210513) - 20210513
 
 ## 1. 게임 관련 URL
 - ⭐️ 해당 URL 요청에 대한 응답 형식은 크게 response와 message로 구성되어 있음
@@ -282,9 +283,10 @@
 ### 2-2. 선수 교체 될 때
 - HTTP request type : `PUT`
 - url : `/play/result` (http://54.180.73.20:8080/play/result)
-#### (1) Request
+#### (1) Request 👈👈 기존 request에서 `gameId` 속성 추가 2021.05.13
 ```json
 {
+   "gameId" : 1,
    "inningId" : 1,
    "batter" : 1,
    "result" : "H",
