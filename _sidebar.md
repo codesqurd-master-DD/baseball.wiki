@@ -2,6 +2,9 @@
 
 - [HOME](https://github.com/codesqurd-master-DD/baseball/wiki)
 
+## API
+
+- [API Document](https://github.com/codesqurd-master-DD/baseball/wiki/API-Document)
 ## 회의록
 
 - [0503](https://github.com/codesqurd-master-DD/baseball/wiki/0503)
